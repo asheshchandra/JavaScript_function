@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://matcha.mizu.sh/@syntax-highlighting.css"
+    />
+    <style>
+      body {
+        background-color: #f8f9fa;
+        color: #212529;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>HTTP verbs - Fetch</h1>
+    <label for="name">Name</label>
+    <input type="text" id="name" /> </br>
+
+    <label for="capital">Capital</label>
+    <input type="text" id="capital" /> </br>
+
+    <label for="population">Population</label>
+    <input type="text" id="population" /> </br>
+
+    <button id="b1">Add A New Country</button>
+    <script>
+      async function postData() {
+
+            const name = document.getElementById("name").value;
+            const capital = document.getElementById("capital").value;
+            const population = document.getElementById("population").value;
+
+            const postData = {
+                name: name,
+                capital: capital,
+                population: population
+            };
+            const response = await fetch("http://localhost:3000/countries", {
+              method: "POST",
+              headers:{
+                  "Content-Type": "application/json"
+              },
+              body: JSON.stringify(postData)
+          });
+          const data = await response.json();
+          console.log(data);
+      }
+
+      document.getElementById("b1").addEventListener("click", postData);
+    </script>
+  </body>
+</html>

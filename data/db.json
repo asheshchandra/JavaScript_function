@@ -1,0 +1,74 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Buy groceries",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "title": "Walk the dog",
+      "completed": true
+    },
+    {
+      "id": "3",
+      "title": "Read a book",
+      "completed": false
+    },
+    {
+      "id": "4",
+      "title": "Write code",
+      "completed": true
+    }
+  ],
+  "countries": [
+    {
+      "id": "1",
+      "name": "United States",
+      "capital": "Washington, D.C.",
+      "population": 331000000
+    },
+    {
+      "id": "2",
+      "name": "Canada",
+      "capital": "Ottawa",
+      "population": 37742154
+    },
+    {
+      "id": "3",
+      "name": "United Kingdom",
+      "capital": "London",
+      "population": 67886011
+    },
+    {
+      "id": "4",
+      "name": "Australia",
+      "capital": "Canberra",
+      "population": 25499884
+    },
+    {
+      "id": "5",
+      "name": "Bangladesh",
+      "capital": "Dhaka",
+      "population": "x million"
+    },
+    {
+      "id": "b805",
+      "name": "India",
+      "capital": "New Delhi",
+      "population": 1400000000
+    },
+    {
+      "id": "0e86",
+      "name": "India",
+      "capital": "New Delhi",
+      "population": 1400000000
+    },
+    {
+      "id": "d0c3",
+      "name": "HHH",
+      "capital": "JJJ",
+      "population": "X"
+    }
+  ]
+}

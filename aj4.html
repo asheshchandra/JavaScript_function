@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://matcha.mizu.sh/@syntax-highlighting.css"
+    />
+  </head>
+  <body>
+    <h1>Welcome to Our Website - Axios</h1>
+    <p>Here is a joke for you:</p>
+    <p id="joke"></p>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        axios.get("https://v2.jokeapi.dev/joke/Programming?safe-mode")
+          .then((response) => {
+            if (response.data.setup) {
+              document.getElementById("joke").innerText =response.data.setup + "   " + response.data.delivery
+                return;
+            } else {
+              document.getElementById("joke").innerText = response.data.joke;
+            }
+          })
+          .catch((err) => console.error(err));
+      });
+    </script>
+  </body>
+</html>
